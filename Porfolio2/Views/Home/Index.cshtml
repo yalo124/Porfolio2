@@ -1,50 +1,57 @@
-﻿
-<link rel="stylesheet" href="~/css/neil.css" asp-append-version="true">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Advent+Pro:ital,wght@0,100..900;1,100..900&family=Instrument+Serif:ital@0;1&family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Jersey+10&family=Orbitron:wght@400..900&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
 
-<h1>@ViewData["Title"]</h1>
+    <link rel="stylesheet" href="~/css/style.css" asp-append-version="true">
 
-<div class="my_image">
-    <img src="~/images/profile.png" alt="profile" class="MyImage">
-</div>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Parisienne&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
 
-<h3 class="font_Myname"><span class="im">I'm</span><br> Neil Benedict Banal Quiambao</h3>
+    <main class="hero">
 
-<div class="Socials">
-    <h4>My Socials:</h4>
-    <div class="Socials_logo">
-        <a href="https://www.facebook.com/neilbenedict.quiambao.1" target="_blank" rel="noopener"><img src="~/images/facebook.png" alt="facebook"></a>
-        <a href="https://github.com/yalo124" target="_blank" rel="noopener"><img src="../images/github.png" alt="github"></a>
-        <a href="https://www.linkedin.com/in/neil-quiambao-3130bb387/" target="_blank" rel="noopener"><img src="../images/linkedin.png" alt="linkedin"></a>
-        <a href="https://www.instagram.com/nlbndct1/" target="_blank" rel="noopener"><img src="../images/instagram.png" alt="instagram"></a>
-    </div>
-</div>
-<br>
-<div class="Tech">
-    <h4>Tech Stack (Beginner):</h4>
-    <div class="tech_logo">
-        <img src="../images/html.png" alt="html">
-        <img src="../images/css.png" alt="css">
-        <img src="../images/js.png" alt="js">
-        <img src="../images/c.png" alt="c">
-        <img src="../images/java.png" alt="java">
-    </div>
-</div>
+        <!-- Navigation -->
+        <nav class="navigation">
+            <a href="#about">ABOUT</a>
+            <a href="mailto:natalierentura@gmail.com">CONTACT</a>
+        </nav>
 
-<div class="academic_status">
-    <h4>Academic Status:</h4>
-    <p>School: Polytechnic University of the Philippines</p>
-    <p>Year: Sophomore</p>
-    <p>Program: Computer Science</p>
-</div>
+        <!-- Main Title -->
+        <h1 class="portfolio-title">PORTFOLIO</h1>
 
-<div class="academic_achievements">
-    <h4>Academic Achievements:</h4>
-    <p>Grade 10: With Honor</p>
-    <p>Grade 11: With High Honor</p>
-    <p>Grade 12: With High Honor</p>
-</div>
+        <!-- Introduction -->
+        <section class="introduction" id="about">
+            <div class="intro-heading">
+                <h2>Hi! I'm</h2>
+                <span class="name">Natalie</span>
+            </div>
 
-    
+            <p class="description">
+                Polytechnic University of the Philippines<br>
+                Sta. Mesa, Manila 2nd Year Computer<br>
+                Science Student.<br>
+                <br>
+                natalierentura@gmail.com<br>
+                +639686080412 <br> 
+                Please hesitate to contact me. 
+                <br> 
+            </p>
+        </section>
+
+        <!-- Profile Picture -->
+        <div class="portrait-frame">
+            <img src="~/images/portrait.jpg.jpeg"
+                 alt="Natalie's portrait"
+                 class="portrait">
+        </div>
+
+    </main>
+
+</body>
+</html>
